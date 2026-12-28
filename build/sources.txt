@@ -1,2 +1,0 @@
-src/com/somaworld/app/MainActivity.java
-build/gen/com/somaworld/app/R.java
